@@ -1,0 +1,88 @@
+Links 
+[Link to doc ](https://docs.google.com/document/d/1TB6dgJcWdK2yUow20zSkoive0hX-mUjzehxPaYcZSRs/edit#heading=h.quljbts3xrm)spring 2024
+
+
+
+
+To do
+Create project proposal
+Share with Drew and Doug
+
+
+Project proposal
+MIE expresses an interest in focusing on augmented reality and virtual reality technologies. And with the use of hands on work and technology. Technology that will be used to develop simulations and there's an option to work with professionals that work with augmented reality and virtual reality. 
+
+Problem statement 
+ The Project will focus on developing simulations for chemical interactions, flight simulator and Microscope Manipulation. MIE is looking for highly motivated candidates to work with augmented reality and virtual reality technologies.
+Plan
+This is my proposed plan for the upcoming project: Firstly, I will begin by engaging in Microscope Manipulation work involving cell manipulation. Additionally, I will undertake the responsibility of controlling the monitors. Secondly I will be working in augmented reality and virtual reality. And I will be engaged in completing tasks and responsibilities. When working in augmented reality and virtual reality.  
+
+
+Herdales 
+I have used augmented reality and virtual reality technology before 
+Unknowables 
+
+I'm Not sure if i have any problems or any concerns yet, when/if i do i will put i in 
+
+Coding in vr
+
+
+Completed
+2/14/24
+2/13/24
+Today i watched videos about the vision pro to learn more information needed 
+I watched 4-6 videos on the Apple pro and i lots of information 
+
+
+
+
+
+
+
+
+
+
+
+
+
+2/12/24
+I worked on code academy today i continued working on the things in codeacademy  that i was working on - 2/7/24 and i watched multiple videos on apple pro
+
+
+
+
+
+
+
+
+
+
+
+
+2/7/24
+I watched a video to learn more about the apple vision pro and see what other people think about the product and too see how it would work
+ 
+I continued working on codeacademy  
+I started the next part of the course 
+
+
+
+
+
+
+
+
+
+
+
+2/6/24 
+I worked on trying to code and finding a new software to use because the python is blocked on microsoft and i couldn't find a website yet but i was working on code academy drew said that would be good to use
+
+1/31/24
+Finalize project proposal 
+1/30/24
+Finish up Project proposal 
+1/24/24
+Work on project proposal 
+1/22/24
+Internship kickoff meeting
