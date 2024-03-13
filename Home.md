@@ -28,7 +28,10 @@ Coding in vr
 
 
 Completed
-2/14/24
+2/13/24
+
+
+
 2/13/24
 Today i watched videos about the vision pro to learn more information needed 
 I watched 4-6 videos on the Apple pro and i lots of information 
