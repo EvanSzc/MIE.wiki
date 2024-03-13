@@ -28,6 +28,24 @@ Coding in vr
 
 
 Completed
+
+2/21/24
+I worked on the same tuff until 3/4/24
+
+2/20/24
+I watched videos and worked on code academy 
+
+2/19/24
+Today i worked on watching more videos and finding out 
+
+2/14/24
+I worked on codeacademy and watched more videos on the apple vision pro 
+And i used the apple vision pro played around with Sky Guide i also took some time checking
+                                                    out the environments and i had fun looking and finding 
+                                                    Constellations.
+
+
+
 2/13/24
 
 
