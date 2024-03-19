@@ -29,6 +29,11 @@ Coding in vr
 
 Completed
 
+3/19/24
+I worked on the flight sim and 
+
+I have been watching videos and working on code academey 
+
 2/21/24
 I worked on the same tuff until 3/4/24
 
