@@ -43,10 +43,10 @@ I worked on the same tuff until 3/4/24
 ## 2/20/24
 I watched videos and worked on code academy 
 
-2/19/24
+## 2/19/24
 Today i worked on watching more videos and finding out 
 
-2/14/24
+## 2/14/24
 I worked on codeacademy and watched more videos on the apple vision pro 
 And i used the apple vision pro played around with Sky Guide i also took some time checking
                                                     out the environments and i had fun looking and finding 
@@ -54,11 +54,11 @@ And i used the apple vision pro played around with Sky Guide i also took some ti
 
 
 
-2/13/24
+## 2/13/24
 
 
 
-2/13/24
+## 2/13/24
 Today i watched videos about the vision pro to learn more information needed 
 I watched 4-6 videos on the Apple pro and i lots of information 
 
@@ -74,7 +74,7 @@ I watched 4-6 videos on the Apple pro and i lots of information
 
 
 
-2/12/24
+## 2/12/24
 I worked on code academy today i continued working on the things in codeacademy  that i was working on - 2/7/24 and i watched multiple videos on apple pro
 
 
@@ -88,7 +88,7 @@ I worked on code academy today i continued working on the things in codeacademy 
 
 
 
-2/7/24
+## 2/7/24
 I watched a video to learn more about the apple vision pro and see what other people think about the product and too see how it would work
  
 I continued working on codeacademy  
@@ -104,14 +104,14 @@ I started the next part of the course
 
 
 
-2/6/24 
+## 2/6/24 
 I worked on trying to code and finding a new software to use because the python is blocked on microsoft and i couldn't find a website yet but i was working on code academy drew said that would be good to use
 
-1/31/24
+## 1/31/24
 Finalize project proposal 
-1/30/24
+## 1/30/24
 Finish up Project proposal 
-1/24/24
+## 1/24/24
 Work on project proposal 
-1/22/24
+## 1/22/24
 Internship kickoff meeting
