@@ -29,8 +29,10 @@ Coding in vr
 
 Completed
 
+3/20/24
+
 3/19/24
-I played withthe flight sim and 
+I played with the flight sim and 
 
 I have been watching videos and working on code academey 
 
