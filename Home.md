@@ -29,17 +29,17 @@ Coding in vr
 
 Completed
 
-3/20/24
+## 3/20/24
 
-3/19/24
+## 3/19/24
 I played with the flight sim and 
 
 I have been watching videos and working on code academey 
 
-2/21/24
+## 2/21/24
 I worked on the same tuff until 3/4/24
 
-2/20/24
+## 2/20/24
 I watched videos and worked on code academy 
 
 2/19/24
