@@ -29,6 +29,12 @@ Coding in vr
 
 Completed
 
+3/27/24
+
+3/26/24
+
+3/25/24
+
 ## 3/20/24
 I worked with the flight sim 
 
