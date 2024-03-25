@@ -9,16 +9,16 @@ Create project proposal
 Share with Drew and Doug
 
 
-Project proposal
+### Project proposal
 MIE expresses an interest in focusing on augmented reality and virtual reality technologies. And with the use of hands on work and technology. Technology that will be used to develop simulations and there's an option to work with professionals that work with augmented reality and virtual reality. 
 
-Problem statement 
+### Problem statement 
  The Project will focus on developing simulations for chemical interactions, flight simulator and Microscope Manipulation. MIE is looking for highly motivated candidates to work with augmented reality and virtual reality technologies.
 Plan
 This is my proposed plan for the upcoming project: Firstly, I will begin by engaging in Microscope Manipulation work involving cell manipulation. Additionally, I will undertake the responsibility of controlling the monitors. Secondly I will be working in augmented reality and virtual reality. And I will be engaged in completing tasks and responsibilities. When working in augmented reality and virtual reality.  
 
 
-Herdales 
+### Herdales 
 I have used augmented reality and virtual reality technology before 
 Unknowables 
 
@@ -27,13 +27,13 @@ I'm Not sure if i have any problems or any concerns yet, when/if i do i will put
 Coding in vr
 
 
-Completed
+### Completed
 
-3/27/24
+## 3/27/24
 
-3/26/24
+## 3/26/24
 
-3/25/24
+## 3/25/24
 
 ## 3/20/24
 I worked with the flight sim 
