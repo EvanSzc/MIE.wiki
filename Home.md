@@ -34,6 +34,7 @@ Coding in vr
 ## 3/26/24
 
 ## 3/25/24
+I worked on looking for a video to watch and I also worked on code academy 
 
 ## 3/20/24
 I worked with the flight sim 
