@@ -34,7 +34,7 @@ Coding in vr
 ## 3/26/24
 
 ## 3/25/24
-I worked on looking for a video to watch and I also worked on code academy 
+I worked on looking for a video to watch about a flight simulator or other sims but I did not find any other videos and I also worked on code academy intro to game development 
 
 ## 3/20/24
 I worked with the flight sim 
