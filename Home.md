@@ -61,10 +61,6 @@ And i used the apple vision pro played around with Sky Guide i also took some ti
 
 
 ## 2/13/24
-
-
-
-## 2/13/24
 Today i watched videos about the vision pro to learn more information needed 
 I watched 4-6 videos on the Apple pro and i lots of information 
 
