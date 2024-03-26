@@ -32,7 +32,6 @@ Coding in vr
 ## 3/27/24
 
 ## 3/26/24
-
 I watched a video of someone installing a flight simulator (video name-"Installed A New Flight Simulator Setup!") 
 ("Chanel Name) Mina Marcos") 
 
