@@ -33,6 +33,9 @@ Coding in vr
 
 ## 3/26/24
 
+I watched a video of someone installing a flight simulator (video name-"Installed A New Flight Simulator Setup!") 
+("Chanel Name) Mina Marcos") 
+
 ## 3/25/24
 I worked on looking for a video to watch about a flight simulator or other sims but I did not find any other videos and I also worked on code academy intro to game development 
 
