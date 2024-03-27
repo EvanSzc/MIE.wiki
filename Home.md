@@ -30,6 +30,7 @@ Coding in vr
 ### Completed
 
 ## 3/27/24
+I will make a video on how to set up the flight sim and how to set it up in vr I watched a video  on some one testing and building a new fight sim video name "My New MOTION Flight SIMULATOR Setup" Chanel Name "Swiss001"
 
 ## 3/26/24
 I watched a video of someone installing a flight simulator (video name-"Installed A New Flight Simulator Setup!") 
