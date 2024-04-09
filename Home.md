@@ -31,7 +31,8 @@ Coding in vr
 
 ## 4/9/23
 I tried to remember my password for Codecademy I tried a few things I thought it was didn't work I will look on my other computer to help 
-so I looked on YouTube for videos to watch 
+so I looked on YouTube for videos to watch "👨‍✈️PMDG 777-300ER HEAVY | CROSSING THE PACIFIC | PHOENIX, AZ - KAILUA, HA | P3D 5.3" started watching did not finish it 
+
 
 ## 3/27/24
 "I will make a video on how to set up the flight sim and how to set it up in vr" did not get this done I watched a video  on some one testing and building a new fight sim video name "My New MOTION Flight SIMULATOR Setup" Chanel Name "Swiss001" and I worked on Codecademy 
