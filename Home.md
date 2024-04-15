@@ -29,7 +29,7 @@ Coding in vr
 
 ### Completed
 
-## 4/9/23
+## 4/9/24
 I tried to remember my password for Codecademy I tried a few things I thought it was didn't work I will look on my other computer to help 
 so I looked on YouTube for videos to watch "👨‍✈️PMDG 777-300ER HEAVY | CROSSING THE PACIFIC | PHOENIX, AZ - KAILUA, HA | P3D 5.3" started watching did not finish it 
 
