@@ -34,6 +34,12 @@ I did some more research on VR/AR technology
 Something I found out for Virtual reality technology with ECG contributed
 is the tools for it already exist in VR for where to place leads when preforming an electrocardiogram (ECG or EKG) is one of the simplest and fastest tests used to evaluate the heart.In vr it gives no active feedback to the student for the out come for incorrect placements of leads.
 
+* The difference between AR and VR in ECG 
+is how AR uses real world settings although  VR is completely virtual 
+
+* AR applications factoring augmented displays with objects and interactions were developed to facilitate learning and training for electrocardiography (ECG)  
+
+
 
 ## 4/15/24
 I did some extra research on VR/AR technology
