@@ -31,7 +31,7 @@ Coding in vr
 
 ## 4/15/24
 I did some extra research on ar/vr technology
-did not find much that I did not know mostly things I did know 
+I did not find much that I didn't know mostly things I did know before I did research  
      
 
 ## 4/9/24
