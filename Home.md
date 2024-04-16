@@ -29,8 +29,14 @@ Coding in vr
 
 ### Completed
 
+4/16/24
+I did some more research on VR/AR technology
+Something I found out for Virtual reality technology with ECG contributed
+is the tools for it already exist in VR for where to place leads when preforming an electrocardiogram (ECG or EKG) is one of the simplest and fastest tests used to evaluate the heart.In vr it gives no active feedback to the student for the out come for incorrect placements of leads.
+
+
 ## 4/15/24
-I did some extra research on ar/vr technology
+I did some extra research on VR/AR technology
 I did not find much that I didn't know mostly things I did know before I did research  
 few things I found out about VR/AR is when ECG is contributed VR - The user in a different, simulated environment using computer-generated sight, sound, and touch sensory stimuli feels like a completely different environment. for AR - provides a computer-simulated enhancements that overlay a user's exising environment. 
      
