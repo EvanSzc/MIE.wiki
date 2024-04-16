@@ -32,6 +32,7 @@ Coding in vr
 ## 4/15/24
 I did some extra research on ar/vr technology
 I did not find much that I didn't know mostly things I did know before I did research  
+few things I found out about VR/AR is when ECG is contributed VR - The user in a different, simulated environment using computer-generated sight, sound, and touch sensory stimuli feels like a completely different environment. for AR - provides a computer-simulated enhancements that overlay a user's exising environment. 
      
 
 ## 4/9/24
