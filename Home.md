@@ -29,6 +29,14 @@ Coding in vr
 
 ### Completed
 
+## 4/17/24
+
+* VR is used in real life for simulating dangerous situations for training purposes. 
+* medical training, games 
+* workforces that use vr. (Healthcare, Tourism, Architecture, Retail, Education, Construction, Automotive, Manufacturing, Entertainment, Niantic, Apple, Real Estate, Google, Unity Technologies.) 
+*  
+
+
 ## 4/16/24
 
 I did some more research on VR/AR technology
