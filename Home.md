@@ -29,6 +29,10 @@ Coding in vr
 
 ### Completed
 
+4/22/24
+* VR can be used for mental health treatment and mental health issues.
+
+
 ## 4/17/24
 
 * VR is used in real life for simulating dangerous situations for training purposes. 
