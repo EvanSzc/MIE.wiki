@@ -29,6 +29,10 @@ Coding in vr
 
 ### Completed
 
+4/23/24
+* this test can also be be used in vr
+EEG is a test that measures electoral activity in the brain 
+
 4/22/24
 * VR can be used for mental health treatment and mental health issues.
 
