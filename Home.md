@@ -29,9 +29,14 @@ Coding in vr
 
 ### Completed
 
+4/24/24
+*Vr is used in healthcare for many purposes. The technology enables surgeons to virtually examine a patient before a procedure , allows medical personal to train in life-like simulators and supports virtual sensory tests for patients with muscle weakness.  
+
+
 4/23/24
 * this test can also be be used in vr
 EEG is a test that measures electoral activity in the brain 
+
 
 4/22/24
 * VR can be used for mental health treatment and mental health issues.
