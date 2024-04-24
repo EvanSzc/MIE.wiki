@@ -32,6 +32,14 @@ Coding in vr
 4/24/24
 *Vr is used in healthcare for many purposes. The technology enables surgeons to virtually examine a patient before a procedure , allows medical personal to train in life-like simulators and supports virtual sensory tests for patients with muscle weakness.  
 
+Benifits 
+* VR technology can make healthcare and healthcare training more accessible, interactive, and customizable. while adoption of VR in health care settings. is still in its early days, more hospitials may turn to virtual solutions in order to serve more patients , train future doctors, and shore up against rising costs.  
+
+challenges 
+*Various barriers are identified as limiting the uptake , such as lack of time snd expertise on how to use avatars in treatment , a lack of personalization of some VR applications to patient needs and treatment goals or the gap in knowlage on the added value of VR in a specific setting.
+
+* 
+
 
 4/23/24
 * this test can also be be used in vr
