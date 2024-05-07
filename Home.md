@@ -29,8 +29,15 @@ Coding in vr
 
 ### Completed
 
+5/7/24  
+* VR technology can also be used for ppt a visual slide show 
+* VR can also be used for visiting places like Egypt the moon and many many more places around the world and off the world.
+ * prices are pretty high depending on the technology they use and how much time and work goes into it.
+  *normally most vr games can be pricy but not all of them are some of the games are free up to $60+  
+
+
 5/1/24
-*
+* I did some research 
 
 
 4/24/24
