@@ -29,6 +29,9 @@ Coding in vr
 
 ### Completed
 
+5/8/24
+* I mostly found some of thine things I have already found like Ecg ppt and more  
+
 5/7/24  
 
 * VR technology can also be used for ppt a visual slide show 
