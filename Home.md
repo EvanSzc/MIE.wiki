@@ -29,6 +29,18 @@ Coding in vr
 
 ### Completed
 
+5/14/24
+* some disadvatages are prices and health risks addiction and icolation
+ * Motion sickness eye strain 
+ * vr emits blue light that makes it difficult to fall asleep in the evening 
+ * the blue light from the Vr suppress the production melatonin in the eveinig
+  *  
+
+
+5/13/24
+Not here 
+
+
 5/8/24
 * I mostly found some of thine things I have already found like Ecg ppt and more  
 
