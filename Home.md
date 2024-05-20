@@ -29,7 +29,19 @@ Coding in vr
 
 ### Completed
 
-5/14/24
+5/20/24
+pros 
+* connects with people 
+* gives detail views 
+* users have awesome experments 
+cons 
+* technology is still experimental 
+* users get addicted to the virtual world 
+
+*vr is both good and bad for scocity. it can be good and bad it has its ups and downs 
+
+
+5/14/24trggrergrg
 * some disadvatages are prices and health risks addiction and icolation
  * Motion sickness eye strain 
  * vr emits blue light that makes it difficult to fall asleep in the evening 
